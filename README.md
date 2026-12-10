@@ -1,0 +1,6 @@
+- Google App Script
+- Fonnte sebagai Whatsapp unofficial untuk API
+- Gemini untuk cek typo saat chat
+- Google Sheet untuk menyimpan data
+- Satu no pengguna
+- Digunakan untuk test dan developer karena semua gratis 
